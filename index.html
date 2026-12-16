@@ -87,7 +87,9 @@
                         <option value="ชาไทย">ชาไทย (30฿)</option>
                         <option value="โกโก้">โกโก้ (30฿)</option>
                         <option value="ชาเขียว">ชาเขียว (30฿)</option>
+                        <option value="กาแฟโบราณ">กาแฟโบราณ (30฿)</option>
                         <option value="ปังปิ้ง">ปังปิ้ง (20฿)</option>
+                        <option value="ปังปิ้งสตอเบอรี่">ปังปิ้งสตอเบอรี่ (20฿)</option>
                     </select>
                 </div>
 
@@ -154,7 +156,9 @@
             "ชาไทย": 30,
             "โกโก้": 30,
             "ชาเขียว": 30,
-            "ปังปิ้ง": 20
+            "กาแฟโบราณ": 30,
+            "ปังปิ้ง": 20,
+            "ปังปิ้งสตอเบอรี่": 25
         };
 
         let orders = [];
@@ -438,7 +442,7 @@
             };
 
             submitBtn.disabled = true;
-            statusMsg.innerText = "กำลังบันทึกลง Google Sheet...";
+            statusMsg.innerText = "กำลังบันทึก";
 
             try {
                 await fetch(GOOGLE_SCRIPT_URL, {
